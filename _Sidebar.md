@@ -11,3 +11,5 @@
 * [백로그](https://www.notion.so/jeong9216/7375b1a22c334febba878ee6eda3cbcf?pvs=4)
 
 ## iOS 기술 고민
+
+## BE 기술 고민
