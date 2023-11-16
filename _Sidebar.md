@@ -9,3 +9,5 @@
 
 * [API 문서](https://www.notion.so/jeong9216/API-8c7ee921f48b4afd89cb95241a718858?pvs=4)
 * [백로그](https://www.notion.so/jeong9216/7375b1a22c334febba878ee6eda3cbcf?pvs=4)
+
+## iOS 기술 고민
