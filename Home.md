@@ -1,5 +1,6 @@
-# moti 
 <img src="https://github.com/boostcampwm2023/iOS02-moti/assets/89075274/779bef03-5b82-458f-9fd1-12d43eeece57" width="150" height="150"/>  
+
+# moti 
 
 - 도전을 사진으로 기록하는 앱
 - 도전을 빠르고 간편하게 기록해 보세요.
