@@ -11,5 +11,7 @@
 * [백로그](https://www.notion.so/jeong9216/7375b1a22c334febba878ee6eda3cbcf?pvs=4)
 
 ## iOS 기술 고민
+* [기술 선택 과정](https://jeong9216.notion.site/iOS-e479ecaf0c1642ebaf6a29e82feca298?pvs=4)
 
 ## BE 기술 고민
+* [기술적 고민](https://jeong9216.notion.site/BE-d50c22867d66429a9c7ac54b457e6b1f?pvs=4)
