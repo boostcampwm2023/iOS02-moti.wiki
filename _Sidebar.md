@@ -6,7 +6,7 @@
 * [그라운드룰](https://github.com/boostcampwm2023/iOS02-moti/wiki/팀-소개#-그라운드룰)
 
 ## 개발문서
-
+* [템플릿](https://github.com/boostcampwm2023/iOS02-moti/wiki/개발-템플릿)
 * [API 문서](https://www.notion.so/jeong9216/API-8c7ee921f48b4afd89cb95241a718858?pvs=4)
 * [백로그](https://github.com/orgs/boostcampwm2023/projects/109/views/2)
 
