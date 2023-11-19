@@ -2,7 +2,7 @@
 
 ## 팀
 
-* [팀원 소개](https://github.com/boostcampwm2023/iOS02-moti/wiki/Test)
+* [팀원 소개](https://github.com/boostcampwm2023/iOS02-moti/wiki/팀원-소개)
 * [그라운드룰](https://www.notion.so/jeong9216/abdf3f7229fe469186dcf11e2ba686bd?pvs=4)
 
 ## 개발문서
