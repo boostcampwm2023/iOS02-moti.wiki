@@ -7,7 +7,7 @@
 
 ## 개발문서
 * [API 문서](https://www.notion.so/jeong9216/API-8c7ee921f48b4afd89cb95241a718858?pvs=4)
-* [백로그](https://github.com/orgs/boostcampwm2023/projects)
+* [백로그](https://github.com/orgs/boostcampwm2023/projects/109)
 
 ## iOS 기술 고민
 
