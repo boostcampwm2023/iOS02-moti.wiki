@@ -13,3 +13,4 @@
 
 
 ## BE 기술 고민
+* [BE 개발 과정](https://www.notion.so/jeong9216/BE-d50c22867d66429a9c7ac54b457e6b1f?pvs=4)
