@@ -9,8 +9,8 @@
 * [API 문서](https://www.notion.so/jeong9216/API-8c7ee921f48b4afd89cb95241a718858?pvs=4)
 * [백로그](https://github.com/orgs/boostcampwm2023/projects/109/views/2)
 
-## iOS 기술 고민
-
+## iOS 개발 일지
+* [1. 프로젝트 소개](https://jeong9216.tistory.com/702)
 
 ## BE 기술 고민
 * [BE 개발 과정](https://www.notion.so/jeong9216/BE-d50c22867d66429a9c7ac54b457e6b1f?pvs=4)
