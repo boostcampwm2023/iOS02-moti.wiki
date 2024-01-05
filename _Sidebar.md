@@ -14,6 +14,6 @@
 * [2. 클린 아키텍처와 Swift Pacakage 모듈화](https://jeong9216.tistory.com/703)
 * [3. Interaction Animation](https://jeong9216.tistory.com/704)
 * [4. 다운 샘플링과 메모리 캐시 개선](https://jeong9216.tistory.com/705)
-
+* [5. 보이스 오버(Voice Over)](https://jeong9216.tistory.com/706)
 ## BE 기술 고민
 * [BE 개발 과정](https://www.notion.so/jeong9216/BE-d50c22867d66429a9c7ac54b457e6b1f?pvs=4)
